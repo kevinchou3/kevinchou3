@@ -25,7 +25,7 @@ I'm a Computer Engineering student at the University of Michigan interested in c
 ## Technical Skills
 
 - **Programming:** C/C++, MATLAB, Python, Java
-- **Hardware & Digital Design:** Verilog, RTL, FPGA
+- **Hardware & Digital Design:** Verilog, RTL/FPGA Design, ModelSim
 
 ## Connect
 
